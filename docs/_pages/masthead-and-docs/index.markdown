@@ -8,6 +8,7 @@ permalink: /
 Hello Geographers! For more information on how to use this site, please read the [Help Page]({{ '/help/' | relative_url }})
 and consider reading the [Conceptual Guide]({{ '/guide/' | relative_url }})
 
+Here is a link for this site's repository: [AWR](https://github.com/geomethods/awr)
 ## Workflow Overview and Findings 
 This workflow evaluates the extent to which State Senate Districts in New Hampshire are racially gerrymandered. NH, a perennial battleground state, becomes the source of much ire every two years when every seat in its legislature goes up for re-election. Both chambers of its bicameral legislature have flipped between Democratic and Republican control several times over the last few decades, making every election and vote particularly important. Given this importance, parties are eager to claim any advantage they can get through gerrymandering and other means. In the most recent redistricting cycle,  Republican control of both chambers has led to a map that likely favors that party; we evaluate the extent that it disadvantages racial minorities in the state.
 
